@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineMax — Experiência Premium</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">CineMax</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#hero" class="nav-link active">Início</a></li>
+        <li><a href="#movies" class="nav-link">Filmes</a></li>
+        <li><a href="#about" class="nav-link">Sobre</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-ghost" id="openLoginBtn">Entrar</button>
+        <button class="btn-primary" id="openRegisterBtn">Cadastrar</button>
+      </div>
+      <button class="nav-hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Experiência Premium de Cinema
+      </div>
+      <h1 class="hero-title">
+        O cinema que você<br />
+        <span class="hero-title-gradient">merece sentir.</span>
+      </h1>
+      <p class="hero-subtitle">
+        Escolha seu filme, selecione sua cadeira favorita e viva uma experiência cinematográfica inigualável.
+      </p>
+      <div class="hero-cta">
+        <button class="btn-hero-primary" id="heroBookBtn">Reservar Agora</button>
+        <button class="btn-hero-ghost">Ver Programação</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">4K</span>
+          <span class="stat-label">Ultra HD</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">Dolby</span>
+          <span class="stat-label">Atmos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">VIP</span>
+          <span class="stat-label">Poltronas</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="cinema-ring ring-1"></div>
+      <div class="cinema-ring ring-2"></div>
+      <div class="cinema-ring ring-3"></div>
+      <div class="cinema-screen-preview">
+        <div class="screen-glow"></div>
+        <div class="screen-content">
+          <div class="screen-icon">▶</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Role para explorar</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===================== FILMES EM CARTAZ ===================== -->
+  <section class="movies-section" id="movies">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-tag">Em Cartaz</div>
+        <h2 class="section-title">Escolha seu Filme</h2>
+        <p class="section-subtitle">Selecione o filme e embarque nessa jornada</p>
+      </div>
+      <div class="movies-grid" id="moviesGrid">
+        <!-- Gerado via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about-section" id="about">
+    <div class="section-container">
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="section-tag">Nossa Missão</div>
+          <h2 class="section-title">Cinema reinventado<br /><span class="gradient-text">para você.</span></h2>
+          <p class="about-desc">
+            O CineMax foi criado com uma única missão: proporcionar a melhor experiência cinematográfica possível. Com tecnologia de ponta, poltronas VIP e atendimento premium, cada sessão é um evento único.
+          </p>
+          <div class="about-features">
+            <div class="feature-item">
+              <div class="feature-icon">◈</div>
+              <div>
+                <strong>Tecnologia 4K Dolby</strong>
+                <p>Imagem e som que transcendem o real</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">◈</div>
+              <div>
+                <strong>Poltronas VIP Reclináveis</strong>
+                <p>Conforto absoluto em cada sessão</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">◈</div>
+              <div>
+                <strong>Gastronomia Exclusiva</strong>
+                <p>Menu especial servido na sua poltrona</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-card">
+            <div class="about-card-inner">
+              <div class="about-stat-big">98%</div>
+              <div class="about-stat-label">de satisfação</div>
+              <div class="about-stars">★★★★★</div>
+            </div>
+          </div>
+          <div class="about-card-sm card-sm-1">
+            <span class="card-sm-icon">🎬</span>
+            <span>+200 filmes/ano</span>
+          </div>
+          <div class="about-card-sm card-sm-2">
+            <span class="card-sm-icon">🏆</span>
+            <span>Melhor Cinema 2024</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">CineMax</span>
+      </div>
+      <p class="footer-copy">© 2025 CineMax. Todos os direitos reservados.</p>
+      <div class="footer-links">
+        <a href="#">Privacidade</a>
+        <a href="#">Termos</a>
+        <a href="#">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== MODAL: CADASTRO ===================== -->
+  <div class="modal-overlay" id="registerModal">
+    <div class="modal-box">
+      <button class="modal-close" data-modal="registerModal">✕</button>
+      <div class="modal-header">
+        <div class="modal-icon">◈</div>
+        <h2>Criar Conta</h2>
+        <p>Junte-se à experiência CineMax</p>
+      </div>
+      <form class="modal-form" id="registerForm">
+        <div class="form-group">
+          <label>Nome Completo</label>
+          <input type="text" id="regName" placeholder="Seu nome completo" required />
+        </div>
+        <div class="form-group">
+          <label>E-mail</label>
+          <input type="email" id="regEmail" placeholder="seu@email.com" required />
+        </div>
+        <div class="form-group">
+          <label>Telefone</label>
+          <input type="tel" id="regPhone" placeholder="(00) 00000-0000" />
+        </div>
+        <div class="form-group">
+          <label>Senha</label>
+          <div class="input-password">
+            <input type="password" id="regPassword" placeholder="Mínimo 8 caracteres" required />
+            <button type="button" class="toggle-pw" data-target="regPassword">👁</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Confirmar Senha</label>
+          <div class="input-password">
+            <input type="password" id="regConfirm" placeholder="Repita a senha" required />
+            <button type="button" class="toggle-pw" data-target="regConfirm">👁</button>
+          </div>
+        </div>
+        <div class="form-check">
+          <input type="checkbox" id="regTerms" required />
+          <label for="regTerms">Aceito os <a href="#">Termos de Uso</a> e <a href="#">Política de Privacidade</a></label>
+        </div>
+        <button type="submit" class="btn-form-primary">Criar Conta</button>
+        <p class="form-switch">Já tem conta? <a href="#" id="switchToLogin">Entrar</a></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================== MODAL: LOGIN ===================== -->
+  <div class="modal-overlay" id="loginModal">
+    <div class="modal-box">
+      <button class="modal-close" data-modal="loginModal">✕</button>
+      <div class="modal-header">
+        <div class="modal-icon">◈</div>
+        <h2>Bem-vindo de volta</h2>
+        <p>Entre na sua conta CineMax</p>
+      </div>
+      <form class="modal-form" id="loginForm">
+        <div class="form-group">
+          <label>E-mail</label>
+          <input type="email" id="loginEmail" placeholder="seu@email.com" required />
+        </div>
+        <div class="form-group">
+          <label>Senha</label>
+          <div class="input-password">
+            <input type="password" id="loginPassword" placeholder="Sua senha" required />
+            <button type="button" class="toggle-pw" data-target="loginPassword">👁</button>
+          </div>
+        </div>
+        <div class="form-row-space">
+          <div class="form-check">
+            <input type="checkbox" id="rememberMe" />
+            <label for="rememberMe">Lembrar de mim</label>
+          </div>
+          <a href="#" class="forgot-link">Esqueci a senha</a>
+        </div>
+        <button type="submit" class="btn-form-primary">Entrar</button>
+        <p class="form-switch">Não tem conta? <a href="#" id="switchToRegister">Cadastrar</a></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================== MODAL: SELEÇÃO DE SESSÃO ===================== -->
+  <div class="modal-overlay" id="sessionModal">
+    <div class="modal-box modal-wide">
+      <button class="modal-close" data-modal="sessionModal">✕</button>
+      <div class="modal-header">
+        <div class="modal-icon">🎬</div>
+        <h2 id="sessionMovieTitle">Escolha a Sessão</h2>
+        <p>Selecione data, horário e sala</p>
+      </div>
+      <div class="session-grid">
+        <div class="session-dates" id="sessionDates"></div>
+        <div class="session-times" id="sessionTimes"></div>
+        <div class="session-rooms" id="sessionRooms"></div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-form-primary" id="goToSeatsBtn" disabled>Escolher Cadeiras →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== MODAL: SELEÇÃO DE CADEIRAS ===================== -->
+  <div class="modal-overlay" id="seatsModal">
+    <div class="modal-box modal-seats">
+      <button class="modal-close" data-modal="seatsModal">✕</button>
+      <div class="modal-header">
+        <div class="modal-icon">🪑</div>
+        <h2>Escolha suas Cadeiras</h2>
+        <p id="seatsSubtitle">Selecione até 8 assentos</p>
+      </div>
+
+      <!-- Tela -->
+      <div class="screen-area">
+        <div class="screen-bar">
+          <span>TELA</span>
+        </div>
+        <div class="screen-glow-bar"></div>
+      </div>
+
+      <!-- Mapa de assentos -->
+      <div class="seats-map" id="seatsMap"></div>
+
+      <!-- Legenda -->
+      <div class="seats-legend">
+        <div class="legend-item"><div class="seat-demo seat-free"></div><span>Disponível</span></div>
+        <div class="legend-item"><div class="seat-demo seat-selected"></div><span>Selecionado</span></div>
+        <div class="legend-item"><div class="seat-demo seat-occupied"></div><span>Ocupado</span></div>
+        <div class="legend-item"><div class="seat-demo seat-vip"></div><span>VIP</span></div>
+      </div>
+
+      <!-- Resumo -->
+      <div class="seats-summary" id="seatsSummary">
+        <div class="summary-info">
+          <span>Cadeiras: <strong id="selectedSeatsLabel">Nenhuma</strong></span>
+          <span>Total: <strong id="totalPrice">R$ 0,00</strong></span>
+        </div>
+        <button class="btn-form-primary" id="goToPaymentBtn" disabled>Ir para Pagamento →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== MODAL: PAGAMENTO ===================== -->
+  <div class="modal-overlay" id="paymentModal">
+    <div class="modal-box modal-wide">
+      <button class="modal-close" data-modal="paymentModal">✕</button>
+      <div class="modal-header">
+        <div class="modal-icon">💳</div>
+        <h2>Pagamento</h2>
+        <p>Escolha como deseja pagar</p>
+      </div>
+
+      <!-- Resumo do pedido -->
+      <div class="order-summary" id="orderSummary"></div>
+
+      <!-- Métodos de pagamento -->
+      <div class="payment-methods">
+        <button class="payment-tab active" data-method="credit">Cartão de Crédito</button>
+        <button class="payment-tab" data-method="debit">Cartão de Débito</button>
+        <button class="payment-tab" data-method="pix">PIX</button>
+        <button class="payment-tab" data-method="wallet">Carteira Digital</button>
+      </div>
+
+      <!-- Formulário Cartão de Crédito -->
+      <div class="payment-form" id="form-credit">
+        <div class="card-preview" id="cardPreview">
+          <div class="card-front">
+            <div class="card-chip"></div>
+            <div class="card-number-display" id="cardNumberDisplay">•••• •••• •••• ••••</div>
+            <div class="card-info-row">
+              <div>
+                <div class="card-label">TITULAR</div>
+                <div class="card-holder-display" id="cardHolderDisplay">SEU NOME</div>
+              </div>
+              <div>
+                <div class="card-label">VALIDADE</div>
+                <div class="card-expiry-display" id="cardExpiryDisplay">MM/AA</div>
+              </div>
+            </div>
+            <div class="card-brand">CINEMAX</div>
+          </div>
+        </div>
+        <div class="card-fields">
+          <div class="form-group">
+            <label>Número do Cartão</label>
+            <input type="text" id="cardNumber" placeholder="0000 0000 0000 0000" maxlength="19" />
+          </div>
+          <div class="form-group">
+            <label>Nome no Cartão</label>
+            <input type="text" id="cardHolder" placeholder="NOME COMO NO CARTÃO" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Validade</label>
+              <input type="text" id="cardExpiry" placeholder="MM/AA" maxlength="5" />
+            </div>
+            <div class="form-group">
+              <label>CVV</label>
+              <input type="text" id="cardCVV" placeholder="•••" maxlength="3" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Parcelas</label>
+            <select id="installments">
+              <option value="1">1x sem juros</option>
+              <option value="2">2x sem juros</option>
+              <option value="3">3x sem juros</option>
+              <option value="6">6x com juros (1,99%)</option>
+              <option value="12">12x com juros (2,49%)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulário Cartão de Débito -->
+      <div class="payment-form hidden" id="form-debit">
+        <div class="card-fields">
+          <div class="form-group">
+            <label>Número do Cartão</label>
+            <input type="text" placeholder="0000 0000 0000 0000" maxlength="19" />
+          </div>
+          <div class="form-group">
+            <label>Nome no Cartão</label>
+            <input type="text" placeholder="NOME COMO NO CARTÃO" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Validade</label>
+              <input type="text" placeholder="MM/AA" maxlength="5" />
+            </div>
+            <div class="form-group">
+              <label>CVV</label>
+              <input type="text" placeholder="•••" maxlength="3" />
+            </div>
+          </div>
+          <div class="debit-info">
+            <span>🔒 Você será redirecionado para autenticação do seu banco</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PIX -->
+      <div class="payment-form hidden" id="form-pix">
+        <div class="pix-container">
+          <div class="pix-qr">
+            <div class="pix-qr-inner" id="pixQR">
+              <div class="qr-placeholder">
+                <div class="qr-grid" id="qrGrid"></div>
+              </div>
+            </div>
+          </div>
+          <div class="pix-info">
+            <h3>Pague com PIX</h3>
+            <p>Escaneie o QR Code ou copie o código abaixo</p>
+            <div class="pix-code-box">
+              <span id="pixCode">00020126580014br.gov.bcb.pix0136cinemax-key@pix.com.br5204000053039865802BR5913CineMax Cinema6009SAO PAULO62070503***6304ABCD</span>
+              <button class="copy-btn" id="copyPixBtn">Copiar</button>
+            </div>
+            <div class="pix-timer">
+              <span>⏱ Expira em: <strong id="pixTimer">10:00</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carteira Digital -->
+      <div class="payment-form hidden" id="form-wallet">
+        <div class="wallet-options">
+          <button class="wallet-btn active" data-wallet="mercadopago">
+            <span class="wallet-icon">💙</span>
+            <span>Mercado Pago</span>
+          </button>
+          <button class="wallet-btn" data-wallet="picpay">
+            <span class="wallet-icon">💚</span>
+            <span>PicPay</span>
+          </button>
+          <button class="wallet-btn" data-wallet="paypal">
+            <span class="wallet-icon">🔵</span>
+            <span>PayPal</span>
+          </button>
+          <button class="wallet-btn" data-wallet="apple">
+            <span class="wallet-icon">⬛</span>
+            <span>Apple Pay</span>
+          </button>
+        </div>
+        <div class="wallet-info">
+          <p>Você será redirecionado para a carteira selecionada para concluir o pagamento com segurança.</p>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <div class="payment-total-bar">
+          <span>Total a pagar:</span>
+          <strong id="paymentTotal">R$ 0,00</strong>
+        </div>
+        <button class="btn-form-primary btn-pay" id="confirmPaymentBtn">Confirmar Pagamento</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== MODAL: CONFIRMAÇÃO ===================== -->
+  <div class="modal-overlay" id="confirmModal">
+    <div class="modal-box modal-confirm">
+      <div class="confirm-animation">
+        <div class="confirm-circle">
+          <div class="confirm-check">✓</div>
+        </div>
+      </div>
+      <h2 class="confirm-title">Reserva Confirmada!</h2>
+      <p class="confirm-subtitle">Seu ingresso foi reservado com sucesso</p>
+      <div class="ticket-card" id="ticketCard"></div>
+      <div class="confirm-actions">
+        <button class="btn-form-primary" id="downloadTicketBtn">Baixar Ingresso</button>
+        <button class="btn-ghost-sm" data-modal="confirmModal">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
